@@ -1,3 +1,4 @@
+# What is it?
 Nous voulons réaliser <b>un jeu par navigateur</b> qui comprendrait deux grandes phases. La première phase est une phase de plateforme, vue de côté, dont le but sera de récolter des tokens. Ces tokens serviront ensuite pour la seconde phase. Cette dernière est une phase de combat, dont la vue sera un peu similaire à Pokémon, et les tokens définiront le nombre d'attaques possibles du joueur.
 <hr>
 
