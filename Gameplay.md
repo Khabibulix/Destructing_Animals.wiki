@@ -29,9 +29,9 @@ The list of moves can be empty or with a length different from the opponent. In 
 When every character has done its move list, the lists are played, each move is performed in sequence individually and consumes required points until there's no move left.
 
 ## Attributes
-* Attack - Damage multiplier and defense penetration. Trumps over defense.
-* Defense - Protection against attacks. Trumps over speed.
-* Speed - The character with the greater speed does it moves the first, if equal opponent has priority, is repeated for each move. Trumps over attack.
+* **Attack** - `Damage multiplier and defense penetration. Trumps over defense.`
+* **Defense** - `Protection against attacks. Trumps over speed.`
+* **Speed** - `The character with the greater speed does it moves the first, if equal opponent has priority, is repeated for each move. Trumps over attack.`
 
 ## Moves
 * Guard - Consumes no `attributes points`, the character attacks if its speed is superior, else he defends himself.
