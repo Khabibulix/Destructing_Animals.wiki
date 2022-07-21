@@ -20,7 +20,7 @@ Once the timer has ended, the player goes to the fighting mode to use its points
 
 In fighting mode, the player, with the resources it has harvested, faces an opponent controlled by A.I with an already assigned amount of `attribute points`. They are both considered as characters.
 
-Each character starts the match with 100 Health Points. Loosed health cannot be recovered except when the fight is over and the player get to fight a new opponent.
+Each character starts the match with 100 Health Points. Loosed health cannot be recovered except when the fight is over and the player gets to fight a new opponent.
 
 The player has to choose and make a list of move to be played in an ordered manner against the opponent. The opponent do same against the player. Each move costs `attribute points` when used.
 
