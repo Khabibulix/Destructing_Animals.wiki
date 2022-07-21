@@ -1,4 +1,4 @@
-# Plateform mode
+# Harvesting mode
 
 Horizontal left-to-right scroller, the player is forced to move forward and can only perform height adjustable jumps.
 
@@ -18,24 +18,32 @@ Once the timer has ended, the player goes to the fighting mode to use its points
 ***
 # Fighting mode
 
-In fighting mode, the player, with the resources it has harvested, faces an opponent controlled by A.I with an already assigned amount of `attribute points`. They are considered as character.
+In fighting mode, the player, with the resources it has harvested, faces an opponent controlled by A.I with an already assigned amount of `attribute points`. They are both considered as characters.
 
-Each character starts with 100 Health Points. Loosed health cannot be recovered except when the fight is over and the player get to fight a new opponent.
+Each character starts the match with 100 Health Points. Loosed health cannot be recovered except when the fight is over and the player get to fight a new opponent.
 
 The player has to choose and make a list of move to be played in an ordered manner against the opponent. The opponent do same against the player. Each move costs `attribute points` when used.
 
 The list of moves can be empty or with a length different from the opponent. In this case, the gap of the move list is filled with the "Guard" move (see definition below).
 
-When every character has its move list, the lists are played, each move is performed in sequence individually and consumes required points until there's no move left.
+When every character has done its move list, the lists are played, each move is performed in sequence individually and consumes required points until there's no move left.
 
 ## Attributes
 * Attack - Damage multiplier and defense penetration. Trumps over defense.
 * Defense - Protection against attacks. Trumps over speed.
-* Speed - The character with the greater speed attacks the first, if equal opponent has priority. Trumps over attack.
+* Speed - The character with the greater speed does it moves the first, if equal opponent has priority, is repeated for each move. Trumps over attack.
 
 ## Moves
-* Guard - Consumes no `attributes points`, the character attacks if its speed is superior, else he defends.
+* Guard - Consumes no `attributes points`, the character attacks if its speed is superior, else he defends himself.
+
+TODO - 3 pure moves, 3 hybrids :
+* Red
+* Blue
+* Green
+* Magenta
+* Yellow
+* Cyan
 
 ***
-Once all the moves are played, the player goes to the plateform mode to harvest more points.
+Once all the moves are played, the player goes to the harvesting mode to try to get more points.
 ***
