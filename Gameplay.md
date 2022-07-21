@@ -14,7 +14,7 @@ The player has 1 minute to collect tokens found in the map to increase its attri
 All stats are capped to 100 `attribute points` maximum for each kind.
 
 ***
-Once the timer has ended, the player goes to the fighting mode.
+Once the timer has ended, the player goes to the fighting mode to use its points.
 ***
 # Fighting mode
 
@@ -31,3 +31,7 @@ The list of moves can be empty or with a length different from the opponent. In 
 
 ## Moves
 * Guard - Consumes no `attributes points`, the character attacks if its speed is superior, else he defends.
+
+***
+Once the timer has ended, the player goes to the plateform mode to harvest more points.
+***
