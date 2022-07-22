@@ -47,3 +47,40 @@ TODO - 3 pure moves, 3 hybrids :
 ***
 Once all the moves are played, the player goes to the harvesting mode to try to get more points.
 ***
+# Simulation
+Player :
+* HP : 100
+* ATK : 20
+* DEF : 20
+* SPD : 20
+
+Opponent :
+* HP : 100
+* ATK : 20
+* DEF : 20
+* SPD : 20
+
+Red Strike Vs Pure stats :
+* ATK * 1.5 = 30 VS Opponent.DEF - 5 = 15
+* 30 - 15 = 15
+* 100 HP -> 85 HP
+
+Red Strike Vs Guard :
+* ATK = 30 VS (Opponent.DEF * 0.5) - 5 = 10 - 5 = 5
+* 30 - 5 = 25
+* 100 HP -> 75 HP
+
+Red Strike Vs Blue Shield :
+* ATK = 30 VS (Opponent.DEF * 150) - 5 = 30 - 5 = 25
+* 30 - 25 = 5
+* 100 HP -> 95 HP
+
+Red Strike Vs Green Warm-up :
+* ATK = 30 VS (Opponent.DEF * 0.75) - 5 = 15 - 5 = 10
+* 30 - 10 = 20
+* 100 HP -> 80 HP
+
+Guard Vs Guard :
+* ATK * 0.5 = 10 VS Opponent.DEF * 0.5 = 10
+* 10 - 10 = 0
+* 100 HP -> 100 HP
