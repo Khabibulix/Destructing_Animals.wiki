@@ -34,15 +34,15 @@ When every character has done its move list, the lists are played, each move is 
 * **Speed** - `The character with the greater speed does it moves the first, if equal opponent has priority, is repeated for each move.` _Trumps over attack_.
 
 ## Moves
-* **Guard** - Consumes no `attributes points`, the character attacks if its speed is superior, else he defends himself.
+* **Guard** - Consumes no `attributes points`, the character attacks (with only 50% of his attack) if its speed is superior, else he defends himself (with only 50% of his defense).
 
 TODO - 3 pure moves, 3 hybrids :
-* Red
-* Blue
-* Green
+* **Red Strike** - Costs 10 red AT - The character attacks with 150% of his attack.
+* **Blue Shield** - Costs 10 blue AT - The character defends himself with 150% of his defense.
+* **Green Warm**-up - Costs 10 green AT - Increases speed by 20 for the remaining of the fight.
 * Magenta
 * Yellow
-* Cyan
+* **Cyan Dodge** - Costs 10 blue and 10 green AT - If defense and speed are both higher than opponent one, the character don't take damage, else he defends himself with 100% of its defense.
 
 ***
 Once all the moves are played, the player goes to the harvesting mode to try to get more points.
