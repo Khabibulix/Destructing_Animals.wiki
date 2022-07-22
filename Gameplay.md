@@ -86,4 +86,4 @@ Guard Vs Guard :
 * 100 HP -> 100 HP
 
 Mathematical Function
-* Red Strike = (C1.ATK * 1.5) - ([C2.DEF * x] - 5)
+* Red Strike (C1.ATK, C2.DEF, x) => (C1.ATK * 1.5) - ([C2.DEF * x] - 5)
