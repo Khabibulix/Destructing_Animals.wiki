@@ -84,3 +84,6 @@ Guard Vs Guard :
 * ATK * 0.5 = 10 VS Opponent.DEF * 0.5 = 10
 * 10 - 10 = 0
 * 100 HP -> 100 HP
+
+Mathematical Function
+* Red Strike = (C1.ATK * 1.5) - ([C2.DEF * x] - 5)
