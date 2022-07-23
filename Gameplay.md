@@ -38,10 +38,10 @@ When every character has done its move list, the lists are played, each move is 
 
 TODO - 3 pure moves, 3 hybrids :
 * **Red Strike** - Costs 10 red AT - The character attacks with 150% of its attack and reduce opponent's defense by 5 until the end of the move.
-* **Blue Shield** - Costs 10 blue AT - The character defends himself with 150% of its defense, this move is triggered even if the opponent has a greater speed.
+* **Blue Shield** - Costs 10 blue AT - The character defends himself with 150% of its defense, this move is triggered even if the opponent has a greater Speed.
 * **Green Warm-up** - Costs 10 green AT - Increases speed by 25 for the remaining of the fight, the character defends himself with 75% of its defense.
-* Magenta ... - Costs 10 red and 10 blue AT - ... , removes next opponent move.
-* Yellow Lightning - Costs 10 red and 10 green AT - ...
+* **Magenta Shock** - Costs 10 red and 10 blue AT - ... , removes next opponent move.
+* **Yellow Lightning** - Costs 10 red and 10 green AT - ...
 * **Cyan Dodge** - Costs 10 blue and 10 green AT - If defense and speed are both higher than opponent one, the character don't take damage, else he defends himself with 100% of its defense, this move is triggered even if the opponent has a greater speed.
 
 ***
