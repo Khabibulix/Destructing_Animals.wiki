@@ -36,13 +36,20 @@ When every character has done its move list, the lists are played, each move is 
 ## Moves
 * **Guard** - Consumes no `attributes points`, the character attacks (with only 50% of its attack) if its speed is superior, else he defends himself (with only 50% of its defense).
 
-TODO - 3 pure moves, 3 hybrids :
+### Pure moves
 * **Red Strike** - Costs 10 red AT - The character attacks with 150% of its attack and reduce opponent's defense by 5 until the end of the move.
 * **Blue Shield** - Costs 10 blue AT - The character defends himself with 150% of its defense, this move is triggered even if the opponent has a greater Speed.
 * **Green Warm-up** - Costs 10 green AT - Increases speed by 25 for the remaining of the fight, the character defends himself with 75% of its defense.
+
+### Hybrid moves
 * **Magenta Shock** - Costs 10 red and 10 blue AT - ... , removes next opponent move.
 * **Yellow Lightning** - Costs 10 red and 10 green AT - ...
 * **Cyan Dodge** - Costs 10 blue and 10 green AT - If defense and speed are both higher than opponent one, the character don't take damage, else he defends himself with 100% of its defense, this move is triggered even if the opponent has a greater speed.
+
+### Cycling - Convert a color to another one
+* **Red Cycling** - Costs 20 red AT - Converts to 10 blue AT.
+* **Blue Cycling** - Costs 20 blue AT - Converts to 10 green AT.
+* **Green Cycling** - Costs 20 green AT - Converts to 10 red AT.
 
 ***
 Once all the moves are played, the player goes to the harvesting mode to try to get more points.
