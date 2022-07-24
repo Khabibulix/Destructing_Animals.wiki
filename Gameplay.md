@@ -1,4 +1,4 @@
-# Harvesting mode
+# Collect mode
 
 Horizontal left-to-right scroller, the player is forced to move forward and can only perform height adjustable jumps.
 
@@ -18,7 +18,7 @@ Once the timer has ended, the player goes to the fighting mode to use its points
 ***
 # Fighting mode
 
-In fighting mode, the player, with the resources it has harvested, faces an opponent controlled by A.I with an already assigned amount of `attribute points`. They are both considered as characters.
+In fighting mode, the player, with the resources it has collected, faces an opponent controlled by A.I with an already assigned amount of `attribute points`. They are both considered as characters.
 
 Each character starts the match with 100 Health Points. Loosed health cannot be recovered except when the fight is over and the player gets to fight a new opponent.
 
@@ -36,6 +36,7 @@ When every character has done its move list, the lists are played, each move is 
 ## Meta-moves
 * **Attack move** - If both characters perform an attack move, the one with the higher speed or having priority attacks and consumes its move first. An attacking character is not considered as defending itself and so has 0 defense.
 * **Defend move** - The character is passive, if he's attacked, he receives a reduced health loss, this amount of reduction is defined by the performed moves.
+* **Instant move** - This move is directly used by the character without entering the move list.
 
 ## Moves
 * **Guard** - Consumes no `attributes points`, the character attacks (with only 50% of its attack) if its speed is superior, else he defends himself (with only 50% of its defense).
@@ -51,12 +52,12 @@ When every character has done its move list, the lists are played, each move is 
 * **Cyan Dodge** - Costs 10 blue and 10 green AT - If defense and speed are both higher than opponent one, the character don't take damage, else he defends himself with 100% of its defense, this move is triggered even if the opponent has a greater speed.
 
 ### Cycling - Converts a color to another one
-* **Red Cycling** - Costs 20 red AT - Converts to 10 blue AT.
-* **Blue Cycling** - Costs 20 blue AT - Converts to 10 green AT.
-* **Green Cycling** - Costs 20 green AT - Converts to 10 red AT.
+* **Red Cycling** - _Instant move_ - Costs 20 red AT - Converts to 10 blue AT.
+* **Blue Cycling** - _Instant move_ - Costs 20 blue AT - Converts to 10 green AT.
+* **Green Cycling** - _Instant move_ - Costs 20 green AT - Converts to 10 red AT.
 
 ***
-Once all the moves are played, the player goes to the harvesting mode to try to get more points.
+Once all the moves are played, the player goes to the Collecting mode to try to get more points.
 ***
 # Simulation
 Player :
