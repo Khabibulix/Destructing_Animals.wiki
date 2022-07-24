@@ -47,9 +47,32 @@ When every character has done its move list, the lists are played, each move is 
 * **Green Warm-up** - Costs 10 green AT - Increases speed by 25 for the remaining of the fight, the character defends himself with 75% of its defense.
 
 ### Hybrid moves
-* **Magenta Shock** - Costs 10 red and 10 blue AT - ... , removes next opponent move.
-* **Yellow Lightning** - Costs 10 red and 10 green AT - ...
-* **Cyan Dodge** - Costs 10 blue and 10 green AT - If defense and speed are both higher than opponent one, the character don't take damage, else he defends himself with 100% of its defense, this move is triggered even if the opponent has a greater speed.
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Cost</th>
+<th>Effect</th>
+</tr>
+<tr>
+<td>Magenta Shock</td>
+<td>Attack move</td>
+<td>10 red and 10 blue AT</td>
+<td>WIP, removes next opponent move.</td>
+</tr>
+<tr>
+<td>Yellow Lightning</td>
+<td>Attack move</td>
+<td>10 red and 10 green AT</td>
+<td>WIP.</td>
+</tr>
+<tr>
+<td>Cyan Dodge</td>
+<td>Defend move</td>
+<td>10 blue and 10 green AT</td>
+<td>If defense and speed are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 100% of its defense.</td>
+</tr>
+</table>
 
 ### Cycling - Converts a color to another one
 <table>
