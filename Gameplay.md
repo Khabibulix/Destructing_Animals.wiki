@@ -52,9 +52,34 @@ When every character has done its move list, the lists are played, each move is 
 * **Cyan Dodge** - Costs 10 blue and 10 green AT - If defense and speed are both higher than opponent one, the character don't take damage, else he defends himself with 100% of its defense, this move is triggered even if the opponent has a greater speed.
 
 ### Cycling - Converts a color to another one
-* **Red Cycling** - _Instant move_ - Costs 20 red AT - Converts to 10 blue AT.
-* **Blue Cycling** - _Instant move_ - Costs 20 blue AT - Converts to 10 green AT.
-* **Green Cycling** - _Instant move_ - Costs 20 green AT - Converts to 10 red AT.
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Cost</th>
+<th>Effect</th>
+</tr>
+<tr>
+<td>Red Cycling</td>
+<td>Instant move</td>
+<td>20 red AT</td>
+<td>Converts to 10 blue AT.</td>
+</tr>
+<tr>
+<td>Blue Cycling</td>
+<td>Instant move</td>
+<td>20 blue AT</td>
+<td>Converts to 10 green AT.</td>
+</tr>
+<tr>
+<td>Green Cycling</td>
+<td>Instant move</td>
+<td>20 green AT</td>
+<td>Converts to 10 red AT.</td>
+</tr>
+</table>
+
+
 
 ***
 Once all the moves are played, the player goes to the Collecting mode to try to get more points.
