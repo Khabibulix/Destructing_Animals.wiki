@@ -74,18 +74,18 @@ The character attacks (with only 50% of its attack) if its speed is superior, el
 <td>Magenta Shock</td>
 <td>Attack move</td>
 <td>
-[10R or 20G]
+[10R or 20B]
 +
-[10B or 20R]
+[10B or 20G]
 <td> The character attacks with 125% of its attack, if the attack is successful, opponent's next move is cancelled.</td>
 </tr>
 <tr>
 <td>Yellow Lightning</td>
 <td>Attack move</td>
 <td>
-[10R or 20G]
+[10R or 20B]
 +
-[10G or 20B]
+[10G or 20R]
 </td>
 <td>Play twice the Red Strike move.</td>
 </tr>
@@ -93,9 +93,9 @@ The character attacks (with only 50% of its attack) if its speed is superior, el
 <td>Cyan Dodge</td>
 <td>Defend move</td>
 <td>
-[10B or 20R]
+[10B or 20G]
 +
-[10G or 20B]
+[10G or 20R]
 </td>
 <td>If defense and speed are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 100% of its defense.</td>
 </tr>
