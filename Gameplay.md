@@ -125,7 +125,7 @@ Increases Speed (G) by 25 for the remaining of the fight, the character defends 
 +
 [10G or 20B]
 </td>
-<td>If defense and speed are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 125% of its defense.</td>
+<td>If defense and speed are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 125% of its defense. If opponent is not attacking, increases Speed (G) by 10 for the remaining of the fight.</td>
 </tr>
 </table>
 
