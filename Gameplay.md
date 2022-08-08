@@ -29,21 +29,37 @@ The list of moves can be empty or with a length different from the opponent. In 
 When every character has done its move list, the lists are played, each move is performed in sequence individually and consumes required points until there's no move left.
 
 ## Attributes
-* **Attack** - `Damage multiplier and defense penetration.` _Trumps over defense_.
-* **Defense** - `Protection against attacks.` _Trumps over speed_.
-* **Speed** - `The character with the greater speed does it moves the first, if equal opponent has priority, is repeated for each move.` _Trumps over attack_.
+* **Attack (R or RAT)** - Convertible into Defense - _Trumps over defense_.
+* **Defense (B or BAT)** - convertible into Speed - _Trumps over speed_.
+* **Speed (G or GAT)** - Convertible into Attack - _Trumps over attack_.
 
 ## Meta-moves
 * **Attack move** - If both characters perform an attack move, the one with the higher speed or having priority attacks and consumes its move first. An attacking character is not considered as defending itself and so has 0 defense.
 * **Defend move** - The character is passive, if he's attacked, he receives a reduced health loss, this amount of reduction is defined by the performed moves.
-* **Instant move** - This move is directly used by the character without entering the move list.
 
 ## Moves
-* **Guard** - Consumes no `attributes points`, the character attacks (with only 50% of its attack) if its speed is superior, else he defends himself (with only 50% of its defense).
+### Default
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Cost</th>
+<th>Effect</th>
+</tr>
+<tr>
+<td>Guard</td>
+<td>Attack move or Defense move</td>
+<td>
+No cost
+<td>
+The character attacks (with only 50% of its attack) if its speed is superior, else he defends himself (with only 50% of its defense).
+</td>
+</tr>
+</table>
 
 ### Pure moves
 * **Red Strike** - Costs 10 red AT - The character attacks with 150% of its attack and reduce opponent's defense by 5 until the end of the move.
-* **Blue Shield** - Costs 10 blue AT - The character defends himself with 150% of its defense, this move is triggered even if the opponent has a greater Speed.
+* **Blue Shield** - Costs 10 blue AT - The character defends himself with 150% of its defense.
 * **Green Warm-up** - Costs 10 green AT - Increases speed by 25 for the remaining of the fight, the character defends himself with 75% of its defense.
 
 ### Hybrid moves
@@ -57,52 +73,33 @@ When every character has done its move list, the lists are played, each move is 
 <tr>
 <td>Magenta Shock</td>
 <td>Attack move</td>
-<td>10 red and 10 blue AT</td>
-<td>WIP, removes next opponent move.</td>
+<td>
+[10R or 20G]
++
+[10B or 20R]
+<td> The character attacks with 125% of its attack, if the attack is successful, opponent's next move is cancelled.</td>
 </tr>
 <tr>
 <td>Yellow Lightning</td>
 <td>Attack move</td>
-<td>10 red and 10 green AT</td>
-<td>WIP.</td>
+<td>
+[10R or 20G]
++
+[10G or 20B]
+</td>
+<td>Play twice the Red Strike move.</td>
 </tr>
 <tr>
 <td>Cyan Dodge</td>
 <td>Defend move</td>
-<td>10 blue and 10 green AT</td>
+<td>
+[10B or 20R]
++
+[10G or 20B]
+</td>
 <td>If defense and speed are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 100% of its defense.</td>
 </tr>
 </table>
-
-### Cycling - Converts a color to another one
-<table>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th>Cost</th>
-<th>Effect</th>
-</tr>
-<tr>
-<td>Red Cycling</td>
-<td>Instant move</td>
-<td>20 red AT</td>
-<td>Converts to 10 blue AT.</td>
-</tr>
-<tr>
-<td>Blue Cycling</td>
-<td>Instant move</td>
-<td>20 blue AT</td>
-<td>Converts to 10 green AT.</td>
-</tr>
-<tr>
-<td>Green Cycling</td>
-<td>Instant move</td>
-<td>20 green AT</td>
-<td>Converts to 10 red AT.</td>
-</tr>
-</table>
-
-
 
 ***
 Once all the moves are played, the player goes to the Collecting mode to try to get more points.
