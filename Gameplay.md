@@ -67,7 +67,7 @@ The character attacks (with only 50% of its attack) if its speed is superior, el
 <tr>
 <td>Red Strike</td>
 <td>Attack move</td>
-<td>[10R or 20G]</td>
+<td>10R or 20G</td>
 <td>
 The character attacks with 150% of its attack and reduce opponent's defense by 5 until the end of the move.
 </td>
@@ -75,7 +75,7 @@ The character attacks with 150% of its attack and reduce opponent's defense by 5
 <tr>
 <td>Blue Shield</td>
 <td>Defend move</td>
-<td>[10B or 20R]</td>
+<td>10B or 20R</td>
 <td>
 The character defends himself with 150% of its defense.
 </td>
@@ -83,9 +83,9 @@ The character defends himself with 150% of its defense.
 <tr>
 <td>Green Warm-up</td>
 <td>Defend move</td>
-<td>[10G or 20B]</td>
+<td>10G or 20B</td>
 <td>
-Increases speed by 25 for the remaining of the fight, the character defends himself with 75% of its defense.
+Increases Speed (G) by 25 for the remaining of the fight, the character defends himself with 75% of its defense.
 </td>
 </tr>
 </table>
