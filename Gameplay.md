@@ -49,8 +49,7 @@ When every character has done its move list, the lists are played, each move is 
 <tr>
 <td>Guard</td>
 <td>Attack move or Defense move</td>
-<td>
-No cost
+<td>No cost</td>
 <td>
 The character attacks (with only 50% of its attack) if its speed is superior, else he defends himself (with only 50% of its defense).
 </td>
@@ -58,9 +57,38 @@ The character attacks (with only 50% of its attack) if its speed is superior, el
 </table>
 
 ### Pure moves
-* **Red Strike** - Costs 10 red AT - The character attacks with 150% of its attack and reduce opponent's defense by 5 until the end of the move.
-* **Blue Shield** - Costs 10 blue AT - The character defends himself with 150% of its defense.
-* **Green Warm-up** - Costs 10 green AT - Increases speed by 25 for the remaining of the fight, the character defends himself with 75% of its defense.
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Cost</th>
+<th>Effect</th>
+</tr>
+<tr>
+<td>Red Strike</td>
+<td>Attack move</td>
+<td>[10R]</td>
+<td>
+The character attacks with 150% of its attack and reduce opponent's defense by 5 until the end of the move.
+</td>
+</tr>
+<tr>
+<td>Blue Shield</td>
+<td>Defend move</td>
+<td>[10B]</td>
+<td>
+The character defends himself with 150% of its defense.
+</td>
+</tr>
+<tr>
+<td>Green Warm-up</td>
+<td>Defend move</td>
+<td>[10G]</td>
+<td>
+Increases speed by 25 for the remaining of the fight, the character defends himself with 75% of its defense.
+</td>
+</tr>
+</table>
 
 ### Hybrid moves
 <table>
