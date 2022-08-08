@@ -67,7 +67,7 @@ The character attacks (with only 50% of its attack) if its speed is superior, el
 <tr>
 <td>Red Strike</td>
 <td>Attack move</td>
-<td>[10R]</td>
+<td>[10R or 20G]</td>
 <td>
 The character attacks with 150% of its attack and reduce opponent's defense by 5 until the end of the move.
 </td>
@@ -75,7 +75,7 @@ The character attacks with 150% of its attack and reduce opponent's defense by 5
 <tr>
 <td>Blue Shield</td>
 <td>Defend move</td>
-<td>[10B]</td>
+<td>[10B or 20R]</td>
 <td>
 The character defends himself with 150% of its defense.
 </td>
@@ -83,7 +83,7 @@ The character defends himself with 150% of its defense.
 <tr>
 <td>Green Warm-up</td>
 <td>Defend move</td>
-<td>[10G]</td>
+<td>[10G or 20B]</td>
 <td>
 Increases speed by 25 for the remaining of the fight, the character defends himself with 75% of its defense.
 </td>
@@ -102,18 +102,18 @@ Increases speed by 25 for the remaining of the fight, the character defends hims
 <td>Magenta Shock</td>
 <td>Attack move</td>
 <td>
-[10R or 20B]
+[10R or 20G]
 +
-[10B or 20G]
+[10B or 20R]
 <td> The character attacks with 125% of its attack, opponent's next move is cancelled.</td>
 </tr>
 <tr>
 <td>Yellow Lightning</td>
 <td>Attack move</td>
 <td>
-[10R or 20B]
+[10R or 20G]
 +
-[10G or 20R]
+[10G or 20B]
 </td>
 <td>Play twice the Red Strike move.</td>
 </tr>
@@ -121,9 +121,9 @@ Increases speed by 25 for the remaining of the fight, the character defends hims
 <td>Cyan Dodge</td>
 <td>Defend move</td>
 <td>
-[10B or 20G]
+[10B or 20R]
 +
-[10G or 20R]
+[10G or 20B]
 </td>
 <td>If defense and speed are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 125% of its defense.</td>
 </tr>
