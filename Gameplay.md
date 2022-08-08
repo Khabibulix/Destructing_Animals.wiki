@@ -51,7 +51,7 @@ When every character has done its move list, the lists are played, each move is 
 <td>Attack move or Defense move</td>
 <td>No cost</td>
 <td>
-The character attacks (with only 50% of its attack) if its speed is superior, else he defends himself (with only 50% of its defense).
+The character attacks (with only 50% of its Attack (R)) if its speed is superior, else he defends himself (with only 50% of its Defense (B)).
 </td>
 </tr>
 </table>
@@ -69,7 +69,7 @@ The character attacks (with only 50% of its attack) if its speed is superior, el
 <td>Attack move</td>
 <td>10R or 20G</td>
 <td>
-The character attacks with 150% of its attack and reduce opponent's defense by 5 until the end of the move.
+The character attacks with 150% of its Attack (R) and reduce opponent's Defense (B) by 5 until the end of the move.
 </td>
 </tr>
 <tr>
@@ -77,7 +77,7 @@ The character attacks with 150% of its attack and reduce opponent's defense by 5
 <td>Defend move</td>
 <td>10B or 20R</td>
 <td>
-The character defends himself with 150% of its defense.
+The character defends himself with 150% of its Defense (B).
 </td>
 </tr>
 <tr>
@@ -85,7 +85,7 @@ The character defends himself with 150% of its defense.
 <td>Defend move</td>
 <td>10G or 20B</td>
 <td>
-Increases Speed (G) by 25 for the remaining of the fight, the character defends himself with 75% of its defense.
+Increases Speed (G) by 25 for the remaining of the fight, the character defends himself with 75% of its Defense (B).
 </td>
 </tr>
 </table>
@@ -105,7 +105,7 @@ Increases Speed (G) by 25 for the remaining of the fight, the character defends 
 [10R or 20G]
 +
 [10B or 20R]
-<td> The character attacks with 125% of its attack, opponent's next move is cancelled.</td>
+<td> The character attacks with 125% of its Attack (R), opponent's next move is cancelled.</td>
 </tr>
 <tr>
 <td>Yellow Lightning</td>
@@ -125,7 +125,7 @@ Increases Speed (G) by 25 for the remaining of the fight, the character defends 
 +
 [10G or 20B]
 </td>
-<td>If defense and speed are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 125% of its defense. If opponent is not attacking, increases Speed (G) by 10 for the remaining of the fight.</td>
+<td>If Defense (B) and Speed (G) are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 125% of its Defense (B). If opponent is not attacking, increases Speed (G) by 10 for the remaining of the fight.</td>
 </tr>
 </table>
 
