@@ -77,7 +77,7 @@ The character attacks (with only 50% of its attack) if its speed is superior, el
 [10R or 20B]
 +
 [10B or 20G]
-<td> The character attacks with 125% of its attack, if the attack is successful, opponent's next move is cancelled.</td>
+<td> The character attacks with 125% of its attack, opponent's next move is cancelled.</td>
 </tr>
 <tr>
 <td>Yellow Lightning</td>
