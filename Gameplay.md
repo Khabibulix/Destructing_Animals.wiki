@@ -97,7 +97,7 @@ The character attacks (with only 50% of its attack) if its speed is superior, el
 +
 [10G or 20R]
 </td>
-<td>If defense and speed are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 100% of its defense.</td>
+<td>If defense and speed are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 125% of its defense.</td>
 </tr>
 </table>
 
