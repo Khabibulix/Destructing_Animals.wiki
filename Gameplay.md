@@ -69,7 +69,7 @@ The character attacks (with only 50% of its Attack (R)) if its speed is superior
 <td>Attack move</td>
 <td>10R or 20G</td>
 <td>
-The character attacks with 150% of its Attack (R) and reduce opponent's Defense (B) by 5 until the end of the move.
+The character attacks with 100% of its Attack (R) and reduce opponent's Defense (B) by 5 until the end of the move.
 </td>
 </tr>
 <tr>
@@ -77,7 +77,7 @@ The character attacks with 150% of its Attack (R) and reduce opponent's Defense 
 <td>Defend move</td>
 <td>10B or 20R</td>
 <td>
-The character defends himself with 150% of its Defense (B).
+The character defends himself with 100% of its Defense (B).
 </td>
 </tr>
 <tr>
@@ -105,7 +105,7 @@ Increases Speed (G) by 25 for the remaining of the fight, the character defends 
 [10R or 20G]
 +
 [10B or 20R]
-<td> The character attacks with 125% of its Attack (R), opponent's next move is cancelled.</td>
+<td> The character attacks with 90% of its Attack (R), opponent's next move is cancelled.</td>
 </tr>
 <tr>
 <td>Yellow Lightning</td>
@@ -125,7 +125,7 @@ Increases Speed (G) by 25 for the remaining of the fight, the character defends 
 +
 [10G or 20B]
 </td>
-<td>If Defense (B) and Speed (G) are both higher than opponent ones, opponent's attack is cancelled, else the user defends himself with 125% of its Defense (B). If opponent is not attacking, increases Speed (G) by 10 for the remaining of the fight.</td>
+<td>Next opponent's attack will be cancelled.</td>
 </tr>
 </table>
 
