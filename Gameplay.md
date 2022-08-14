@@ -125,7 +125,7 @@ Increases Speed (G) by 25 for the remaining of the fight, the character defends 
 +
 [10G or 20B]
 </td>
-<td>Next opponent's attack will be cancelled.</td>
+<td>Opponent's next attack will be cancelled.</td>
 </tr>
 </table>
 
