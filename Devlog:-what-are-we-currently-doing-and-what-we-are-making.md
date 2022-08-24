@@ -2,11 +2,25 @@
 
 I'm currently working on the collision. I want to check if the player is hitting a brick.
 
+### Cut the problem in subproblems
 ![Sans titre](https://user-images.githubusercontent.com/80721211/184653400-645f05cf-4617-4c36-a1a8-6bfa5cdab526.png)
 
 Left side and right side are currently working. My conditions are not too precise, but, the behaviour is getting close to a real game. I'm encountering problems for up side, because, the player needs to stay on the brick, the bricks needs to move with the player above, which is hard. My conditions are good, but the solution i found is to fix the gameheight to the brick_height, so, my player is stuck above the imaginary line of the brick.
 
 These solution is quite artificial, i'll find a way to fix it. On my gif, we can see: collision precision problem while jumping and, most obvious, why my solution is shitty.
 
+### Obvious problem
 ![Game to name - Mozilla Firefox 2022-08-15 16-24-45](https://user-images.githubusercontent.com/80721211/184654636-c9e57533-0585-4774-93ec-fcc34ed95afb.gif)
+
+# Platformer Phase 24/08
+
+Pitchumi found a working solution for collision on top side of the brick, we shall not move the player in <em> hard code </em>, instead, we are changin the way he is falling, using the velocity.
+
+### Working code
+![Sans titre](https://user-images.githubusercontent.com/80721211/186471475-6b146a5c-f5d1-417d-8626-ad19621ff503.png)
+
+I'll work on the problem with that solution, i'll try to fix the collision without <em> hardcoding </em> the player coordinates. In myhead i'm thinking like this, to split the problem. The player should be jumping, the player should be just below the brick and the player should fall immediatly. We want the illusion that the player is bouncing downward the brick. The problem is solved using the power of the <strong>gravity</strong>. However, my conditions are overloading and sometimes, the player is obviously at the down side but the condition for right side is activating. I'll fix that, now or in the future.
+
+### My step of today
+![Game to name — Mozilla Firefox 2022-08-24 18-32-52](https://user-images.githubusercontent.com/80721211/186474151-5249a95d-f1fc-41af-88df-ca1850d0ed27.gif)
 
