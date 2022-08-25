@@ -35,5 +35,12 @@ That solution has his pro and cons, for example, we are not directly modifying t
 ### What we are doing for inputs
 ![Sans titre](https://user-images.githubusercontent.com/80721211/186669618-9d13ca7a-c4a5-4692-99f1-187ce5a975bb.png)
 
-But with that solution we can't jump while going right, which we are used to in games. We want, if two keys are pressed at the same time, to deal with that.
+But with that solution we can't jump while going right, which we are used to in games. We want, if two keys are pressed at the same time, to deal with that. Issue fixed.
+
+### Easiest pattern behaviour is correct
+![Game to name — Mozilla Firefox 2022-08-25 15-42-35](https://user-images.githubusercontent.com/80721211/186682202-7b0a41c7-3b33-464d-843d-8447ef886787.gif)
+
+We can see that there are some displaying bugs, the viewing distance is fucked up, but my pattern is scrolling and displaying. I have some more complex patterns in mind, this one, for example and here is how i will do.
+### Process
+![Sans titre](https://user-images.githubusercontent.com/80721211/186685168-21213510-97f0-43c4-8ecf-eae272012ec9.png)
 
