@@ -24,3 +24,16 @@ I'll work on the problem with that solution, i'll try to fix the collision witho
 ### My step of today
 ![Game to name — Mozilla Firefox 2022-08-24 18-32-52](https://user-images.githubusercontent.com/80721211/186474151-5249a95d-f1fc-41af-88df-ca1850d0ed27.gif)
 
+
+# Platformer Phase 25/08
+
+Collision is now fixed, all sides are correct. I want to work on my inputs that feel a little rusty. Here is a little schema of the inputs that we currently have.
+### Subproblem
+![Sans titre](https://user-images.githubusercontent.com/80721211/186669068-7068a2f0-9115-47e1-a1b4-e45d1de8614d.png)
+
+That solution has his pro and cons, for example, we are not directly modifying the player coordinates, we are modifying his speed, you can see the code below.
+### What we are doing for inputs
+![Sans titre](https://user-images.githubusercontent.com/80721211/186669618-9d13ca7a-c4a5-4692-99f1-187ce5a975bb.png)
+
+But with that solution we can't jump while going right, which we are used to in games. We want, if two keys are pressed at the same time, to deal with that.
+
