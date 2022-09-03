@@ -43,4 +43,22 @@ But with that solution we can't jump while going right, which we are used to in 
 We can see that there are some displaying bugs, the viewing distance is fucked up, but my pattern is scrolling and displaying. I have some more complex patterns in mind, this one, for example and here is how i will do.
 ### Process
 ![Sans titre](https://user-images.githubusercontent.com/80721211/186685168-21213510-97f0-43c4-8ecf-eae272012ec9.png)
+<br>
+
+# Platformer Phase 03/09
+
+### Problems, again.
+I was happy about my collision, but i can see now that there is problems (again), I fixed the bottom collision, in fact my player could'nt jump if he was under a brick. It was pretty funny to see, but not professionnal at all. Here is my solution for this problem, it's working, i tested it under differents positions:
+![Sans titre](https://user-images.githubusercontent.com/80721211/188268929-bc089fdd-2e7b-48c8-ad16-1a0958099935.png)
+
+### Bugs 2, the return
+I was testing random spawning for my bricks, and i saw that there is a really obvious collision problem.
+![Game to name — Mozilla Firefox 2022-09-03 13-38-49](https://user-images.githubusercontent.com/80721211/188269022-7e645e86-009a-4f84-88f3-315420436514.gif) <br>
+We can detect two problems: 
+<ol>
+<li> The player is caught by the brick and as the speed of the brick is greater than player's, i think that's why the player is getting pushed</li>
+<li> The player is getting crushed when coming at the left side of the screen without being spawned back</li>
+</ol>
+I'll need to fix the code inside the left collision case and add a feature to make the player come back into the field.
+
 
