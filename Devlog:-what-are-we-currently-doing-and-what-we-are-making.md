@@ -59,6 +59,6 @@ We can detect two problems:
 <li> The player is caught by the brick and as the speed of the brick is greater than player's, i think that's why the player is getting pushed</li>
 <li> The player is getting crushed when coming at the left side of the screen without being spawned back</li>
 </ol>
-I'll need to fix the code inside the left collision case and add a feature to make the player come back into the field.
+I'll need to fix the code inside the left collision case and add a feature to make the player come back into the field. I found a solution for the collision, my code was in a <strong>forEach</strong> loop which cannot be exited. So i converted it in a <strong>for of</strong> loop and i add breakpoints to exit the loop after that precise set of instructions. The result is a little bit catchy, i like it. So, my player cannot be stuck anymore. BUT, there is a strange behaviour when the player is between two close bricks, it is "grabbed" between them... I'll move on to the teleporting feature if the player is too close of the left border.
 
 
