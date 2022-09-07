@@ -62,7 +62,7 @@ We can detect two problems:
 I'll need to fix the code inside the left collision case and add a feature to make the player come back into the field. I found a solution for the collision, my code was in a <strong>forEach</strong> loop which cannot be exited. So i converted it in a <strong>for of</strong> loop and i add breakpoints to exit the loop after that precise set of instructions. The result is a little bit catchy, i like it. So, my player cannot be stuck anymore. BUT, there is a strange behaviour when the player is between two close bricks, it is "grabbed" between them... I'll move on to the teleporting feature if the player is too close of the left border.
 
 
-# Platformer Page 07/09
+# Platformer Phase 07/09
 
 I'm currently on the collectables. I have assets for each one, with a different color. I'll display it with a random color and a random position and if the player touch it, we'll make it disappear. This is my original logic. I manage to do it, i have a spawning of random color gems, i'll need to do two things right after that:
 <ol>
@@ -71,4 +71,6 @@ I'm currently on the collectables. I have assets for each one, with a different 
 </ol>
 
 ![Game to name — Mozilla Firefox 2022-09-07 14-04-37](https://user-images.githubusercontent.com/80721211/188874704-0d226cab-8c3d-4ca6-9385-c97a11cb95a2.gif)
+
+The behaviour of my gems is correct, the "score" is incrementing without errors and is ready for fighter page, i'll stop here for this phase.
 
