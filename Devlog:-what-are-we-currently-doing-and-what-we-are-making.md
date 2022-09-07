@@ -74,3 +74,8 @@ I'm currently on the collectables. I have assets for each one, with a different 
 
 The behaviour of my gems is correct, the "score" is incrementing without errors and is ready for fighter page, i'll stop here for this phase.
 
+Todo:
+<ul>
+<li>[] Adding time contraint</li>
+<li>[] Make brick collision better</li>
+</ul>
